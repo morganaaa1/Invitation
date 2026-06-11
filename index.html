@@ -5,345 +5,357 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Save The Date - Ali & Sindy</title>
 
-    <!-- Meta Tags untuk Preview Link (Open Graph) di WhatsApp, IG, dll -->
     <meta property="og:title" content="Save The Date - Ali & Sindy">
     <meta property="og:description" content="Please save the date for our wedding! July 5th, 2026.">
     <meta property="og:url" content="https://morganaaa1.github.io/Invitation/">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://morganaaa1.github.io/Invitation/assets/frame.png">
-    <meta property="og:image:alt" content="Ali & Sindy">
 
-    <!-- Meta Tags khusus Twitter/X -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Save The Date - Ali & Sindy">
-    <meta name="twitter:description" content="Please save the date for our wedding! July 5th, 2026.">
-    <meta name="twitter:image" content="https://morganaaa1.github.io/Invitation/assets/frame.png">
-
-    <!-- Favicon (menggunakan inisial A&S dan hati dalam gaya pencil yang serasi) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30,30 L60,90 L90,30' fill='none' stroke='%231a1a1a' stroke-width='8'/%3E%3Cpath d='M60,60 L90,90' fill='none' stroke='%231a1a1a' stroke-width='8'/%3E%3Cpath d='M60,90 C45,75 10,40 20,25 C25,15 45,10 60,30 C75,10 95,15 100,25 C110,40 75,75 60,90' fill='none' stroke='%23e65245' stroke-width='6'/%3E%3C/svg%3E">
-
-    <!-- Tambahkan Google Material Icons stylesheet -->
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Montserrat:wght@500;600&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Montserrat:wght@400;500;600&display=swap');
 
         body {
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            min-height: 100dvh;
+            margin: 0; padding: 0;
+            display: flex; justify-content: center; align-items: center;
+            min-height: 100vh; min-height: 100dvh;
             background-color: #cac8c5;
         }
 
-        /* --- LAYAR SAMPUL (COVER) --- */
         #welcome-overlay {
-            position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: #f2efe9;
-            z-index: 99999;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: #f2efe9; z-index: 99999;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
             transition: opacity 1s ease, visibility 1s;
         }
 
         #welcome-overlay h2 {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 32px;
-            color: #1a1a1a;
-            margin-bottom: 30px;
-            font-weight: 400;
+            font-size: 32px; color: #1a1a1a; margin-bottom: 30px; font-weight: 400;
         }
 
         #open-invitation {
-            padding: 12px 28px;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 10px;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            background: #e65245;
-            color: white;
-            border: none;
-            border-radius: 30px;
-            cursor: pointer;
-            box-shadow: 0 8px 20px rgba(230, 82, 69, 0.3);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            padding: 12px 28px; font-family: 'Montserrat', sans-serif;
+            font-size: 10px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
+            background: #e65245; color: white; border: none; border-radius: 30px; cursor: pointer;
+            box-shadow: 0 8px 20px rgba(230, 82, 69, 0.3); transition: transform 0.3s ease;
         }
 
-        #open-invitation:hover {
-            transform: scale(1.05);
-            box-shadow: 0 10px 25px rgba(230, 82, 69, 0.5);
-        }
+        #open-invitation:hover { transform: scale(1.05); }
 
-        /* --- STYLE KARTU --- */
         .card {
-            position: relative;
-            width: 100%;
-            max-width: 420px;
-            height: 100dvh;
-            background-color: #f2efe9;
-            padding: 10vh 20px;
-            box-sizing: border-box;
-            text-align: center;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            align-items: center;
-            overflow: hidden; 
+            position: relative; width: 100%; max-width: 420px; height: 100dvh;
+            background-color: #f2efe9; padding: 8vh 20px; box-sizing: border-box;
+            text-align: center; box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            display: flex; flex-direction: column; justify-content: space-between;
+            align-items: center; overflow: hidden; 
         }
 
         @media (min-width: 480px) {
-            .card {
-                min-height: 650px;
-                height: 90vh;
-                max-height: 800px;
-                padding: 40px 20px;
-            }
+            .card { min-height: 650px; height: 90vh; max-height: 800px; padding: 30px 20px; }
         }
 
         .card::before {
-            content: "";
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
+            content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
             background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-            opacity: 0.35;
-            mix-blend-mode: color-burn;
-            pointer-events: none;
-            z-index: 1;
+            opacity: 0.35; mix-blend-mode: color-burn; pointer-events: none; z-index: 1;
         }
 
-        .content {
-            position: relative;
-            z-index: 2;
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
+        .content { position: relative; z-index: 2; width: 100%; display: flex; flex-direction: column; align-items: center; }
 
         .name {
             font-family: 'Cormorant Garamond', serif;
-            font-size: clamp(38px, 10vw, 48px);
-            font-weight: 400;
-            line-height: 0.95;
-            margin: 0;
-            color: #1a1a1a;
-            letter-spacing: -0.5px;
+            font-size: clamp(34px, 9vw, 44px); font-weight: 400; line-height: 0.95;
+            margin: 0; color: #1a1a1a; letter-spacing: -0.5px;
         }
 
-        .name:first-of-type { margin-bottom: 25px; }
-        .name:last-of-type { margin-top: 30px; }
+        .name:first-of-type { margin-bottom: 20px; }
+        .name:last-of-type { margin-top: 25px; }
 
         .subtitle, .details p {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 8.5px;
-            font-weight: 600;
-            letter-spacing: 1.5px;
-            line-height: 1.6;
-            color: #444;
-            margin: 0;
-            text-transform: uppercase;
+            font-family: 'Montserrat', sans-serif; font-size: 8.5px; font-weight: 600;
+            letter-spacing: 1.5px; line-height: 1.6; color: #444; margin: 0; text-transform: uppercase;
         }
 
-        .details { margin-top: 25px; }
+        .details { margin-top: 20px; }
         .details p { margin: 4px 0; }
 
-        .location-link {
-            color: inherit;
-            text-decoration: none;
-            display: inline-block;
-            border-bottom: 1px solid transparent;
-            transition: border-bottom 0.3s ease;
+        .location-link, .calendar-link { color: inherit; text-decoration: none; display: inline-block; border-bottom: 1px dashed transparent; transition: all 0.3s ease; cursor: pointer; }
+        .location-link { color: #e65245; }
+        .location-link:hover, .calendar-link:hover { border-bottom: 1px dashed #e65245; transform: scale(1.05); }
+        .calendar-link:hover { color: #e65245; }
+
+        .btn-rsvp {
+            margin-top: 15px; padding: 8px 24px; font-family: 'Montserrat', sans-serif;
+            font-size: 9px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
+            background: transparent; color: #1a1a1a; border: 1px solid #1a1a1a; border-radius: 20px;
+            cursor: pointer; transition: all 0.3s ease; display: inline-flex; align-items: center;
         }
 
-        .location-link:hover { border-bottom: 1px solid #444; }
+        .btn-rsvp:hover { background: #1a1a1a; color: #f2efe9; }
 
-        .calendar-link {
-            color: inherit;
-            text-decoration: none;
-            display: inline-block;
-            transition: all 0.3s ease;
-            border-bottom: 1px dashed transparent;
+        .photo-section { position: relative; margin: 20px 0; width: 220px; height: 270px; display: flex; justify-content: center; align-items: center; z-index: 5; }
+        .couple-photo { width: 190px; height: 240px; object-fit: cover; filter: sepia(0.6) contrast(1.2) brightness(0.85) grayscale(0.4); position: relative; z-index: 2; transition: all 0.6s ease; }
+        .couple-photo:hover { transform: scale(1.05); filter: none; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+        .heart-svg { position: absolute; top: -20px; left: -15px; width: 260px; height: 310px; z-index: 3; pointer-events: none; mix-blend-mode: multiply; }
+        .heart-path { fill: none; stroke: #e65245; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1200; stroke-dashoffset: 1200; }
+        
+        @keyframes drawHeart { to { stroke-dashoffset: 0; } }
+        .animate-heart .heart-path { animation: drawHeart 2.5s ease-in-out forwards; animation-delay: 0.5s; }
+
+        .material-icons { vertical-align: middle; margin-right: 5px; font-size: 16px; }
+
+        .modal-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(26, 26, 26, 0.6); backdrop-filter: blur(4px); z-index: 99995; 
+            display: flex; justify-content: center; align-items: center;
+            opacity: 0; visibility: hidden; transition: opacity 0.3s ease; overflow-y: auto; padding: 20px 0;
+        }
+        .modal-overlay.active { opacity: 1; visibility: visible; }
+
+        .modal-content {
+            position: relative; /* Ditambahkan agar tombol close diletakkan absolut dengan benar */
+            background: #f2efe9; width: 90%; max-width: 400px; padding: 35px 25px;
+            border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            transform: translateY(20px); transition: transform 0.4s ease; text-align: center; margin: auto;
+        }
+        .modal-overlay.active .modal-content { transform: translateY(0); }
+
+        .btn-close { position: absolute; top: 15px; right: 15px; background: none; border: none; cursor: pointer; padding: 5px; transition: 0.3s; z-index: 10; }
+        .btn-close:hover { transform: rotate(90deg); color: #e65245; }
+
+        .modal-title { font-family: 'Cormorant Garamond', serif; font-size: 28px; margin: 0 0 20px 0; font-weight: 500; }
+
+        /* Form Styles */
+        .form-group { margin-bottom: 15px; text-align: left; }
+        .form-group label { display: block; font-family: 'Montserrat', sans-serif; font-size: 10px; font-weight: 600; text-transform: uppercase; color: #444; margin-bottom: 6px; }
+        .form-control { width: 100%; padding: 10px 12px; font-family: 'Montserrat', sans-serif; font-size: 13px; background: transparent; border: 1px solid #b5b3af; border-radius: 6px; box-sizing: border-box; outline: none; }
+        .form-control:focus { border-color: #e65245; }
+        textarea.form-control { resize: vertical; min-height: 60px; }
+
+        .btn-submit { width: 100%; padding: 12px; margin-top: 10px; font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; text-transform: uppercase; background: #1a1a1a; color: #f2efe9; border: none; border-radius: 6px; cursor: pointer; transition: 0.3s; }
+        .btn-submit:hover:not(:disabled) { background: #e65245; }
+        .btn-submit:disabled { background: #6b6b6b; cursor: not-allowed; }
+
+        /* RSVP List Styles */
+        .rsvp-messages-container {
+            margin-top: 30px;
+            border-top: 1px dashed #b5b3af;
+            padding-top: 20px;
+            text-align: left;
+        }
+        .rsvp-messages-container h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px; margin: 0 0 15px 0; color: #1a1a1a; text-align: center;
         }
 
-        .calendar-link:hover, .calendar-link:active {
-            color: #e65245;
-            border-bottom: 1px dashed #e65245;
-            transform: scale(1.05);
+        #rsvp-list {
+            max-height: 250px; 
+            overflow-y: auto;
+            padding-right: 5px;
         }
+        #rsvp-list::-webkit-scrollbar { width: 4px; }
+        #rsvp-list::-webkit-scrollbar-track { background: transparent; }
+        #rsvp-list::-webkit-scrollbar-thumb { background-color: #b5b3af; border-radius: 4px; }
 
-        @keyframes drawHeart {
-            from { stroke-dashoffset: 1200; }
-            to { stroke-dashoffset: 0; }
+        .message-card {
+            background: rgba(255, 255, 255, 0.5);
+            border: 1px solid #d9d7d3;
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 12px;
         }
-
-        @keyframes fadeInShadow {
-            from { opacity: 0; }
-            to { opacity: 1; }
+        .msg-header {
+            display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;
         }
+        .msg-name {
+            font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 600; color: #1a1a1a;
+        }
+        .msg-badge {
+            font-family: 'Montserrat', sans-serif; font-size: 8px; font-weight: 600; text-transform: uppercase; padding: 3px 6px; border-radius: 4px;
+        }
+        .badge-yes { background: #e8f5e9; color: #2e7d32; }
+        .badge-no { background: #ffebee; color: #c62828; }
+        .msg-text {
+            font-family: 'Montserrat', sans-serif; font-size: 11px; color: #444; line-height: 1.5; margin: 0;
+        }
+        .loading-text { font-family: 'Montserrat', sans-serif; font-size: 11px; color: #666; text-align: center; }
 
-        .photo-section {
-            position: relative;
-            margin: 30px 0;
-            width: 220px;
-            height: 270px;
+        /* --- UPDATE STYLES GIFT CONTAINER --- */
+        .gift-container { background: rgba(255, 255, 255, 0.6); border: 1px dashed #b5b3af; border-radius: 8px; padding: 15px; margin-bottom: 20px; text-align: center; }
+        .gift-title { font-family: 'Montserrat', sans-serif; font-size: 10px; font-weight: 600; text-transform: uppercase; color: #444; margin-bottom: 12px !important; }
+        
+        .accounts-wrapper {
             display: flex;
-            justify-content: center;
+            justify-content: space-between;
+            align-items: stretch;
+        }
+
+        .account-block { 
+            flex: 1; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: space-between;
             align-items: center;
-            z-index: 5; 
+        }
+        
+        .account-block:first-child { 
+            /* border-right: 1px dashed #b5b3af;  */
+            padding-right: 10px; 
+        }
+        .account-block:last-child { 
+            padding-left: 10px; 
         }
 
-        .couple-photo {
-            width: 190px;
-            height: 240px;
-            object-fit: cover;
-            filter: sepia(0.6) contrast(1.2) brightness(0.85) grayscale(0.4);
-            position: relative;
-            z-index: 2;
-            transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        }
-
-        .couple-photo:hover, .couple-photo:active {
-            transform: scale(1.05);
-            filter: sepia(0) contrast(1) brightness(1) grayscale(0);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-        }
-
-        .heart-svg {
-            position: absolute;
-            top: -20px;
-            left: -15px;
-            width: 260px;
-            height: 310px;
-            z-index: 3;
-            pointer-events: none;
-            mix-blend-mode: multiply; 
-        }
-
-        .heart-path {
-            fill: none;
-            stroke: #e65245;
-            stroke-width: 4.5;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-            filter: url(#pencil-texture); 
-            stroke-dasharray: 1200;
-            stroke-dashoffset: 1200;
-        }
-
-        .heart-shadow {
-            fill: none;
-            stroke: rgba(0,0,0,0.05);
-            stroke-width: 6;
-            filter: blur(2px);
-            transform: translate(2px, 2px);
-            opacity: 0;
-        }
-
-        /* Class untuk memicu animasi setelah undangan dibuka */
-        .animate-heart .heart-path {
-            animation: drawHeart 2.5s ease-in-out forwards;
-            animation-delay: 0.5s;
-        }
-
-        .animate-heart .heart-shadow {
-            animation: fadeInShadow 1s ease-in forwards;
-            animation-delay: 2.5s;
-        }
-
-        /* --- STYLE UNTUK IKON --- */
-        .material-icons {
-            vertical-align: middle;
-            margin-right: 5px; /* Margin untuk ikon di samping teks */
-            color: inherit; /* Gunakan warna teks induk */
-            font-size: 16px; /* Sesuaikan ukuran ikon */
-        }
-
-        /* Penyesuaian margin khusus untuk ikon di dalam link kalender agar terlihat lebih seimbang */
-        .subtitle .material-icons {
-            margin-right: 1px;
-            color: #444; /* Warna Montserrat */
-        }
-
-        /* Penyesuaian ikon lokasi */
-        .location-link .material-icons {
-            margin-right: 0px;
-            font-size: 14px;
-            vertical-align: sub; /* Penyesuaian kecil untuk perataan teks */
-        }
-
+        .bank-name { font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 600; color: #0066AE; margin:0;}
+        .acc-number { font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 1px; margin: 5px 0 !important; color: #1a1a1a; }
+        .acc-name { font-family: 'Montserrat', sans-serif; font-size: 10px; color: #444; margin-bottom: 12px !important; }
+        
+        .btn-copy { width: 100%; background: #e65245; color: #f2efe9; border: none; border-radius: 4px; padding: 6px 0; font-family: 'Montserrat', sans-serif; font-size: 8px; font-weight: 600; text-transform: uppercase; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: 0.3s; box-sizing: border-box; }
+        .btn-copy:hover { background: #1a1a1a; }
+        
+        .map-container { width: 100%; height: 250px; border-radius: 8px; overflow: hidden; margin-bottom: 15px; border: 1px solid #d9d7d3; }
+        .success-msg { display: none; font-family: 'Montserrat', sans-serif; font-size: 13px; line-height: 1.6; color: #2e7d32; padding: 15px 0; }
+        .success-msg.active { display: block; }
     </style>
 </head>
 <body>
 
-    <!-- LAYAR SAMPUL -->
     <div id="welcome-overlay">
         <h2>Ali & Sindy</h2>
         <button id="open-invitation">Buka Undangan</button>
     </div>
 
-    <svg style="width:0; height:0; position:absolute;" aria-hidden="true" focusable="false">
-        <filter id="pencil-texture" x="-10%" y="-10%" width="120%" height="120%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="4" result="noise1" />
-            <feDisplacementMap in="SourceGraphic" in2="noise1" scale="4" xChannelSelector="R" yChannelSelector="G" result="disp1" />
-            <feTurbulence type="fractalNoise" baseFrequency="1.5" numOctaves="2" result="noise2" />
-            <feDisplacementMap in="disp1" in2="noise2" scale="1.5" xChannelSelector="R" yChannelSelector="G" />
-        </filter>
-    </svg>
-
     <div class="card">
         <div class="content">
             <h1 class="name">Ali Nabilah<br>Ramadhan</h1>
-
-            <div class="subtitle" style="margin-top: 25px;">
+            <div class="subtitle" style="margin-top: 20px;">
                 <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+of+Ali+%26+Sindy&dates=20260705T020000Z/20260705T140000Z&details=Save+the+date+for+our+wedding!&location=Bandasari,+Bandung" target="_blank" rel="noopener noreferrer" class="calendar-link">
-                    <span class="material-icons">event</span> <!-- Ikon Kalender -->
-                    Please put this date in<br>your calendar
+                    <span class="material-icons">event</span> Please put this date in<br>your calendar
                 </a>
             </div>
 
-            <!-- Bagian Foto & Coretan Hati -->
             <div class="photo-section" id="photo-container">
-                <img src="./assets/1.jpg" alt="Couple" class="couple-photo">
-                
+                <img src="./assets/1.jpg" onerror="this.src='https://placehold.co/190x240/d9d7d3/1a1a1a?text=Couple+Photo'" alt="Couple" class="couple-photo">
                 <svg class="heart-svg" viewBox="0 0 200 250" xmlns="http://www.w3.org/2000/svg">
-                    <path class="heart-shadow" d="M 105,235 C 70,210 5,130 20,65 C 30,30 70,20 95,65 C 130,20 170,30 180,70 C 190,130 140,210 115,245 L 125,255"></path>
                     <path class="heart-path" d="M 105,235 C 70,210 5,130 20,65 C 30,30 70,20 95,65 C 130,20 170,30 180,70 C 190,130 140,210 115,245 L 125,255"></path>
                 </svg>
             </div>
 
             <div class="details">
                 <p>July 5th 2026</p>
-                <p>
-                    <a href="https://maps.app.goo.gl/TTTGZRANcC3VsvBg7" target="_blank" rel="noopener noreferrer" class="location-link">
-                        <span class="material-icons">place</span> <!-- Ikon Lokasi -->
-                        Bandasari, Bandung
-                    </a>
-                </p>
-                <p>Formal invitation to follow</p>
+                <p><a id="open-map-btn" class="location-link"><span class="material-icons">place</span> Bandasari, Bandung</a></p>
+                <p style="margin-top: 10px;">Formal invitation to follow</p>
+                <button id="open-rsvp-btn" class="btn-rsvp"><span class="material-icons">mail_outline</span> R S V P</button>
             </div>
-
             <h1 class="name">Sindy<br>Triyani</h1>
         </div>
     </div>
 
-    <!-- AUDIO PLAYER -->
-    <audio id="bg-audio" src="./assets/song.mp3" loop preload="auto" aria-hidden="true"></audio>
+    <div id="map-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="btn-close" onclick="closeModal('map-modal')"><span class="material-icons">close</span></button>
+            <h3 class="modal-title">Location Map</h3>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126715.79586180373!2d107.46654228965615!3d-7.054778393527494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68eb0000000001%3A0x6b4f8d5f309990e4!2sBandasari%2C%20Cangkuang%2C%20Bandung%20Regency%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1718000000000!5m2!1sen!2sid" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <a href="https://maps.app.goo.gl/TTTGZRANcC3VsvBg7" target="_blank" style="font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; color: #e65245; text-decoration: none; display: inline-flex; align-items: center;">
+                Buka di Google Maps <span class="material-icons" style="font-size: 14px; margin-left: 4px;">open_in_new</span>
+            </a>
+        </div>
+    </div>
 
-    <button id="music-toggle" aria-label="Toggle music" title="Play / Pause music" style="position:fixed;right:18px;bottom:18px;z-index:9999;width:56px;height:56px;border-radius:50%;background:#e65245;border:none;box-shadow:0 6px 18px rgba(0,0,0,0.2);display:flex;align-items:center;justify-content:center;color:#fff;cursor:pointer;">
-        <svg id="music-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <div id="rsvp-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="btn-close" onclick="closeModal('rsvp-modal')"><span class="material-icons">close</span></button>
+            <h3 class="modal-title">R S V P</h3>
+
+            <div class="gift-container">
+                <p class="gift-title">Wedding Gift</p>
+                <p style="font-family: 'Montserrat', sans-serif; font-size: 10px; color: #555; line-height: 1.5; margin: 0 0 15px 0; text-align: center;">
+                    Tanpa mengurangi rasa hormat, bagi Anda yang ingin memberikan tanda kasih, dapat mengirimkannya melalui transfer rekening atau ke alamat berikut:
+                </p>
+                
+                <div class="accounts-wrapper">
+                    <div class="account-block">
+                        <p class="bank-name">Bank BCA</p>
+                        <p class="acc-number" id="rek-ali">1280743549</p>
+                        <p class="acc-name">a.n. Ali Nabilah Ramadhan</p> 
+                        <button type="button" class="btn-copy" id="btn-copy-ali" onclick="copyRekening('rek-ali', 'btn-copy-ali')">
+                            <span class="material-icons" style="font-size: 12px; margin-right: 4px;">content_copy</span> Salin
+                        </button>
+                    </div>
+
+                    <!-- <div class="account-block">
+                        <p class="bank-name">Bank BCA</p>
+                        <p class="acc-number" id="rek-sindy">0987654321</p> 
+                        <p class="acc-name">a.n. Sindy Triyani</p>
+                        <button type="button" class="btn-copy" id="btn-copy-sindy" onclick="copyRekening('rek-sindy', 'btn-copy-sindy')">
+                            <span class="material-icons" style="font-size: 12px; margin-right: 4px;">content_copy</span> Salin
+                        </button>
+                    </div> -->
+                </div>
+
+                <div style="border-top: 1px dashed #b5b3af; padding-top: 12px; margin-top: 15px; text-align: left;">
+                    <p style="font-family: 'Montserrat', sans-serif; font-size: 9px; font-weight: 600; text-transform: uppercase; color: #444; margin: 0 0 6px 0; display: flex; align-items: center;">
+                        <span class="material-icons" style="font-size: 14px; margin-right: 4px;">home</span> Alamat Pengiriman Kado
+                    </p>
+                    <p id="alamat-pengiriman" style="font-family: 'Montserrat', sans-serif; font-size: 10px; color: #555; margin: 0 0 10px 0; line-height: 1.4;">
+                        Sekeloa GG.Masjid 2 No 41 RT 01 RW 09A Margahayu Selatan, KAB. BANDUNG, MARGAHAYU, JAWA BARAT, ID, 40228 (Penerima: Ali / Sindy)
+                    </p>
+                    <button type="button" class="btn-copy" id="btn-copy-alamat" onclick="copyRekening('alamat-pengiriman', 'btn-copy-alamat')" style="width: auto; padding: 6px 14px; font-size: 8px; display: inline-flex;">
+                        <span class="material-icons" style="font-size: 11px; margin-right: 4px;">content_copy</span> Salin Alamat
+                    </button>
+                </div>
+            </div>
+            
+            <form id="rsvp-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Will You Attend?</label>
+                    <select name="attendance" class="form-control" required>
+                        <option value="" disabled selected>Select Attendance</option>
+                        <option value="yes">Yes, I will attend</option>
+                        <option value="no">Sorry, I can't make it</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Wishes for the Couple</label>
+                    <textarea name="wishes" class="form-control"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+
+            <div id="rsvp-success" class="success-msg">
+                <span class="material-icons" style="font-size: 32px; color: #2e7d32; display: block; margin-bottom: 5px;">check_circle</span>
+                Thank you for your RSVP!
+            </div>
+
+            <div class="rsvp-messages-container">
+                <h4>Wishes</h4>
+                <div id="rsvp-list">
+                    <p class="loading-text">Loading messages...</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <audio id="bg-audio" src="./assets/song.mp3" loop preload="auto"></audio>
+    <button id="music-toggle" style="position:fixed;right:18px;bottom:18px;z-index:9990;width:52px;height:52px;border-radius:50%;background:#e65245;border:none;box-shadow:0 6px 18px rgba(0,0,0,0.2);display:flex;align-items:center;justify-content:center;color:#fff;cursor:pointer; transition: 0.3s;">
+        <svg id="music-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M8 5v14l11-7z" fill="currentColor"/> 
         </svg>
     </button>
 
     <script>
+        const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzbj8W6vwgkGCQFW7Hm2p-oybN01fVAVA_GJ7djsdeT2U7Xfg8WIGqZ42J1XuMtKzKY/exec';
+        
         const audio = document.getElementById('bg-audio');
         const btn = document.getElementById('music-toggle');
         const icon = document.getElementById('music-icon');
@@ -351,57 +363,137 @@
         const overlay = document.getElementById('welcome-overlay');
         const photoContainer = document.getElementById('photo-container');
 
-        // Mengatur volume lagu (0.0 sampai 1.0)
         audio.volume = 0.7;
 
-        function setIconPlaying() {
-            icon.innerHTML = '<path d="M6 5H9V19H6zM15 5H18V19H15z" fill="currentColor"/>';
-        }
-        function setIconPaused() {
-            icon.innerHTML = '<path d="M8 5v14l11-7z" fill="currentColor"/>';
-        }
-
-        function updateButton(playing){
-            if (playing) {
+        btn.addEventListener('click', function(){
+            if (audio.paused) {
+                audio.play();
                 btn.style.background = '#e65245';
-                setIconPlaying();
-                btn.setAttribute('aria-pressed','true');
+                icon.innerHTML = '<path d="M6 5H9V19H6zM15 5H18V19H15z" fill="currentColor"/>';
             } else {
+                audio.pause();
                 btn.style.background = '#6b6b6b';
-                setIconPaused();
-                btn.setAttribute('aria-pressed','false');
+                icon.innerHTML = '<path d="M8 5v14l11-7z" fill="currentColor"/>';
             }
-        }
+        });
 
-        // --- FUNGSI BUKA UNDANGAN ---
         openBtn.addEventListener('click', function() {
-            // Putar musik (diizinkan karena dipicu klik tombol pengguna)
             audio.play().then(() => {
-                updateButton(true);
-            }).catch((error) => {
-                console.error("Gagal memutar audio.", error);
-                updateButton(false);
-            });
-
-            // Sembunyikan layar sampul
+                btn.style.background = '#e65245';
+                icon.innerHTML = '<path d="M6 5H9V19H6zM15 5H18V19H15z" fill="currentColor"/>';
+            }).catch(e => console.log(e));
             overlay.style.opacity = '0';
-            setTimeout(() => {
-                overlay.style.visibility = 'hidden';
-            }, 1000);
-
-            // Mulai animasi coretan hati
+            setTimeout(() => overlay.style.visibility = 'hidden', 1000);
             photoContainer.classList.add('animate-heart');
         });
 
-        // Fitur Toggle Play/Pause pada tombol melayang
-        btn.addEventListener('click', function(){
-            if (audio.paused) {
-                audio.play().then(()=> updateButton(true)).catch(()=> updateButton(false));
-            } else {
-                audio.pause();
-                updateButton(false);
+        // Modal Controls
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+            if(modalId === 'rsvp-modal') {
+                loadRSVPMessages(); 
             }
+        }
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            if(modalId === 'rsvp-modal') {
+                setTimeout(() => {
+                    document.getElementById('rsvp-form').style.display = 'block';
+                    document.getElementById('rsvp-success').classList.remove('active');
+                    document.getElementById('rsvp-form').reset();
+                }, 300);
+            }
+        }
+
+        document.getElementById('open-map-btn').addEventListener('click', () => openModal('map-modal'));
+        document.getElementById('open-rsvp-btn').addEventListener('click', () => openModal('rsvp-modal'));
+
+        // Handle Submit Form RSVP ke Apps Script
+        const rsvpForm = document.getElementById('rsvp-form');
+        rsvpForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+            const submitBtn = rsvpForm.querySelector('.btn-submit');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = 'Sending...';
+            submitBtn.disabled = true;
+
+            const formData = new FormData(rsvpForm);
+            
+            fetch(APPS_SCRIPT_URL, {
+                method: 'POST',
+                body: formData
+            }).then(response => response.json())
+              .then(data => {
+                rsvpForm.style.display = 'none';
+                document.getElementById('rsvp-success').classList.add('active');
+                loadRSVPMessages(); 
+            }).catch(error => {
+                alert("Terjadi kesalahan saat mengirim RSVP.");
+            }).finally(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            });
         });
+
+        // Fetch Data dari Apps Script & Tampilkan
+        function loadRSVPMessages() {
+            const listContainer = document.getElementById('rsvp-list');
+            
+            if(APPS_SCRIPT_URL === 'URL_APPS_SCRIPT_ANDA_DISINI') {
+                listContainer.innerHTML = '<p class="loading-text" style="color:#c62828;">Error: Masukkan Apps Script URL terlebih dahulu di kode JS.</p>';
+                return;
+            }
+
+            fetch(APPS_SCRIPT_URL)
+                .then(response => response.json())
+                .then(data => {
+                    listContainer.innerHTML = ''; 
+                    
+                    if(data.length === 0) {
+                        listContainer.innerHTML = '<p class="loading-text">Belum ada ucapan. Jadilah yang pertama!</p>';
+                        return;
+                    }
+
+                    data.forEach(item => {
+                        if(!item.name) return; 
+
+                        const badgeClass = item.attendance === 'yes' ? 'badge-yes' : 'badge-no';
+                        const badgeText = item.attendance === 'yes' ? 'Hadir' : 'Tidak Hadir';
+                        
+                        const card = document.createElement('div');
+                        card.className = 'message-card';
+                        card.innerHTML = `
+                            <div class="msg-header">
+                                <span class="msg-name">${item.name}</span>
+                                <span class="msg-badge ${badgeClass}">${badgeText}</span>
+                            </div>
+                            <p class="msg-text">${item.wishes ? item.wishes : '<i>(Tanpa pesan)</i>'}</p>
+                        `;
+                        listContainer.appendChild(card);
+                    });
+                })
+                .catch(err => {
+                    listContainer.innerHTML = '<p class="loading-text" style="color:#c62828;">Gagal memuat pesan.</p>';
+                });
+        }
+
+        // FUNGSI COPY REKENING & ALAMAT
+        function copyRekening(elementId, btnId) {
+            const rekText = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(rekText).then(() => {
+                const copyBtn = document.getElementById(btnId);
+                const originalHtml = copyBtn.innerHTML;
+                
+                copyBtn.innerHTML = '<span class="material-icons" style="font-size: 12px; margin-right: 4px;">check</span> Disalin';
+                copyBtn.style.background = '#2e7d32';
+                
+                setTimeout(() => {
+                    copyBtn.innerHTML = originalHtml;
+                    copyBtn.style.background = '#e65245';
+                }, 2000);
+            });
+        }
     </script>
 </body>
 </html>
